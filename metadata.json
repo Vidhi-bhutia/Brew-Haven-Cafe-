@@ -1,0 +1,5 @@
+{
+  "name": "Brew Haven Café",
+  "description": "A premium, aesthetic café website for Brew Haven Café in Koregaon Park, Pune, featuring a warm, cozy vibe and a curated coffee menu.",
+  "requestFramePermissions": ["geolocation"]
+}
